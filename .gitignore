@@ -1,0 +1,65 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Jupyter Lab
+.jupyter/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Data files (descomenta si no quieres versionar datasets)
+# data/
+# datasets/
+# *.csv
+# *.xlsx
+# *.parquet
+
+# Models (Machine Learning)
+# models/
+# *.pkl
+# *.joblib
+# *.h5
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Coverage and testing
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Type checkers
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
